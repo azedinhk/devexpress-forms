@@ -33,7 +33,7 @@ The skill is about the interface only. It adds no database code and follows what
 git clone https://github.com/azedinhk/devexpress-forms.git; Set-Location devexpress-forms
 New-Item -ItemType Directory "$HOME\.claude\skills" -Force; Copy-Item skill\devexpress-forms "$HOME\.claude\skills" -Recurse -Force
 ```
-**Claude app:** upload [dist/devexpress-forms.skill](dist/devexpress-forms.skill) where you manage your skills.
+**Claude app:** download [devexpress-forms.skill](https://github.com/azedinhk/devexpress-forms/releases/latest/download/devexpress-forms.skill) and upload it where you manage your skills.
 
 Then ask in your own words, for example: *"Create an orders form with a customer list, a date filter and a print button, in English and French."*
 

@@ -9,8 +9,8 @@
 ## 2. Publish
 - [x] Create the repository and upload this folder.
 - [x] Sponsor button turned on.
-- [ ] Add topics: `devexpress`, `winforms`, `csharp`, `claude`, `claude-skill`.
-- [ ] Make release `v1.0.0` with `dist/devexpress-forms.skill` attached.
+- [x] Topics: `devexpress`, `winforms`, `csharp`, `claude-code`, `claude-skills`.
+- [x] Release `v1.0.0`, with `devexpress-forms.skill` attached.
 
 ## 3. Prove that it helps
 - [ ] Compare the same requests with and without the skill: does it compile, does it pass the checker, does the designer open it. Publish the figures, good or bad.
