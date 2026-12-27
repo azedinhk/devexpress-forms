@@ -27,6 +27,22 @@ Asked for a DevExpress form, an AI assistant tends to mix versions, build the sc
 
 The skill is about the interface only. It adds no database code and follows whatever your project already uses.
 
+## This skill or the official ones?
+DevExpress publishes its own free [agent skills](https://github.com/DevExpress/agent-skills). If you use a recent version, start there. This project is for older and multilingual WinForms applications.
+
+| | Official WinForms skills | This skill |
+|---|---|---|
+| DevExpress version | written for 26.2; they keep the version of an existing project | tested with 20.1 only |
+| Products | many: WinForms, WPF, Blazor, web, reports and more | WinForms and its reports |
+| Designer-friendly code | yes | yes, with a script that checks for known mistakes |
+| Checking that a member exists | online documentation, through the DevExpress MCP server | the DevExpress files installed on your PC |
+| Translated and right-to-left forms | no guide found | guide, checks, and a picture of the form in each language |
+| Spreadsheet and PDF viewer controls | no guide found | guide |
+| AI chat, MVVM, property grid | a skill for each | not a focus |
+| Maintained by | DevExpress | one person |
+
+Compared on 27 December 2026 by searching the files of the official WinForms skills (release 2.2.0). Something wrong or out of date? Please open an issue.
+
 ## Install
 **Claude Code:** copy the folder `skill/devexpress-forms` into `.claude/skills` of your user folder. In PowerShell:
 ```powershell
@@ -40,6 +56,7 @@ Then ask in your own words, for example: *"Create an orders form with a customer
 ## Requirements
 - Windows, Visual Studio 2019 or newer, and **your own licensed DevExpress WinForms**. Nothing from DevExpress is included here.
 - Tested with DevExpress **20.1** only. The scripts look for the newest version installed, but other versions have not been tried.
+- The example forms pass the checker, but have not been opened in the Visual Studio designer yet.
 
 ## Tests
 ```powershell
