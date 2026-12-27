@@ -2,7 +2,7 @@
 
 2026-12-27, DevExpress 20.1, Microsoft Windows NT 10.0.26300.0. Written by `tests\Run-Tests.ps1`.
 
-**166 of 166 checks passed**, including 48 code examples from the guides, in 102 s.
+**166 of 166 checks passed**, including 48 code examples from the guides, in 62 s.
 
 ## Build
 

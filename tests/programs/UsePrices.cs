@@ -31,11 +31,12 @@ static class P
         {
             SetFocus(IsWindowVisible(last) ? last : (s.Handle));
             h = GetFocus();
-            var text = Control.FromHandle(h) as TextBoxBase;       // the cell editor selects its text when the focus comes back
-            if (text != null)
-                text.Select(text.TextLength, 0);
         }
 
+        // The cell editor selects its text when the focus comes back, whoever gave it back: the next key would replace it
+        var text = Control.FromHandle(h) as TextBoxBase;
+        if (text != null && text.SelectionLength > 0)
+            text.Select(text.TextLength, 0);
         return last = h;
     }
     [DllImport("user32")]
