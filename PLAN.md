@@ -3,7 +3,7 @@
 ## 1. Before publishing
 - [x] Licence: MIT.
 - [ ] Open the three forms of `examples/Demo` in the Visual Studio designer.
-- [ ] Create a donation account, then write its name in `.github/FUNDING.yml`. Check first that the service pays out in your country.
+- [x] Donation page: Ko-fi, set in `.github/FUNDING.yml`.
 - [x] Commits use the GitHub `noreply` address. Also tick *Keep my email addresses private* in *Settings > Emails*.
 
 ## 2. Publish

@@ -2,6 +2,8 @@
 
 Teaches Claude to build **DevExpress WinForms screens in C#** that open in the Visual Studio designer, work in several languages including right-to-left ones, and use only what exists in the DevExpress version you have installed.
 
+<a href="https://ko-fi.com/zinoone"><img src="https://storage.ko-fi.com/cdn/kofi5.png" alt="Support this project on Ko-fi" height="36"></a>
+
 | Invoice | Price list in a spreadsheet, French | PDF reader, Arabic |
 |---|---|---|
 | ![Invoice form](docs/images/invoice-english.png) | ![Price list form](docs/images/prices-french.png) | ![PDF reader form](docs/images/reader-arabic.png) |
@@ -46,9 +48,13 @@ powershell -ExecutionPolicy Bypass -File tests\Run-Tests.ps1
 It takes about a minute. See the [latest results](docs/test-results.md), the [report](REPORT.md) with the known limits, and the [plan](PLAN.md).
 
 ## Support this project
-This skill was built and tested with Claude, by one person with a paid Claude subscription. If it saves you time, a donation helps pay for that subscription, and so for new guides and tests. It stays free either way. A donation link will appear here soon; until then, a star helps other people find it.
+This skill was built and tested with Claude, by one person with a paid Claude subscription. If it saves you time, a donation helps pay for that subscription, and so for new guides and tests. It stays free either way.
 
-A bug report with your DevExpress version helps just as much.
+<a href="https://ko-fi.com/zinoone"><img src="https://storage.ko-fi.com/cdn/kofi5.png" alt="Support this project on Ko-fi" height="36"></a>
+
+The Ko-fi page is also the home of my colouring books: a tip there supports this work too.
+
+No money to spare? A star, or a bug report with your DevExpress version, helps just as much.
 
 ## Licence
 [MIT](LICENSE): free to use, change and share, also in commercial work, as long as the licence text stays with it. DevExpress itself needs its own licence.
