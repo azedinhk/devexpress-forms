@@ -2,7 +2,7 @@
 
 ## 1. Before publishing
 - [x] Licence: MIT.
-- [ ] Open the three forms of `examples/Demo` in the Visual Studio designer.
+- [x] Open the three forms of `examples/Demo` in the Visual Studio designer.
 - [x] Donation page: Ko-fi, set in `.github/FUNDING.yml`.
 - [x] Commits use the GitHub `noreply` address. Also tick *Keep my email addresses private* in *Settings > Emails*.
 

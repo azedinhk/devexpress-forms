@@ -1,7 +1,7 @@
 # Report
 
 ## In short
-The skill does what it promises on DevExpress 20.1: every check of the test suite passes ([full list](docs/test-results.md)). It has **not** been tried on another DevExpress version, and nobody has yet opened the example forms in the Visual Studio designer.
+The skill does what it promises on DevExpress 20.1: every check of the test suite passes ([full list](docs/test-results.md)). The three example forms were also opened by hand in the Visual Studio designer. It has **not** been tried on another DevExpress version.
 
 ## What was tested
 | Area | How |
@@ -27,7 +27,7 @@ The suite itself was tested by giving it a copy of the skill with faults planted
 | The API lookup said that some existing types did not exist | `Find-DxApi.ps1` |
 
 ## Not tested
-- **Visual Studio designer.** The checker looks for what is known to stop it, which is not the same as opening the forms.
+- **Visual Studio designer, beyond the three example forms.** Those were opened by hand on 27 December 2026. For any other form, the checker looks for what is known to stop the designer, which is not the same as opening it.
 - **DevExpress versions other than 20.1**, and .NET 6 or newer projects.
 - **A real printer.** Print windows and previews do open.
 - **Pasting in the spreadsheet from the clipboard.** Wrong values set by code are refused.

@@ -56,7 +56,7 @@ Then ask in your own words, for example: *"Create an orders form with a customer
 ## Requirements
 - Windows, Visual Studio 2019 or newer, and **your own licensed DevExpress WinForms**. Nothing from DevExpress is included here.
 - Tested with DevExpress **20.1** only. The scripts look for the newest version installed, but other versions have not been tried.
-- The example forms pass the checker, but have not been opened in the Visual Studio designer yet.
+- The three example forms open in the Visual Studio designer (opened by hand with DevExpress 20.1).
 
 ## Tests
 ```powershell
