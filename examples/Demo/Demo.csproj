@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup><Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration><Platform>AnyCPU</Platform><OutputType>WinExe</OutputType><RootNamespace>Demo</RootNamespace><AssemblyName>Demo</AssemblyName><TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion><OutputPath>bin\</OutputPath></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" /><Reference Include="System.Core" /><Reference Include="System.Drawing" /><Reference Include="System.Windows.Forms" /><Reference Include="System.Data" /><Reference Include="System.Xml" />
+    <Reference Include="DevExpress.BonusSkins.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.BonusSkins.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Charts.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Charts.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.CodeParser.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.CodeParser.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Data.Desktop.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Data.Desktop.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Data.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Data.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.DataAccess.v20.1.UI"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.DataAccess.v20.1.UI.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.DataAccess.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.DataAccess.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Office.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Office.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Pdf.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Pdf.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Printing.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Printing.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.RichEdit.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.RichEdit.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Sparkline.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Sparkline.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Utils.v20.1.UI"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Utils.v20.1.UI.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Utils.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Utils.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Xpo.v20.1.Extensions"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Xpo.v20.1.Extensions.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Xpo.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Xpo.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraBars.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraBars.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraCharts.v20.1.Extensions"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraCharts.v20.1.Extensions.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraCharts.v20.1.UI"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraCharts.v20.1.UI.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraCharts.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraCharts.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraDialogs.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraDialogs.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraEditors.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraEditors.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraGrid.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraGrid.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraLayout.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraLayout.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraPrinting.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraPrinting.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraReports.v20.1.Extensions"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraReports.v20.1.Extensions.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraReports.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraReports.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraTreeList.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraTreeList.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraSpreadsheet.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraSpreadsheet.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Spreadsheet.v20.1.Core"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Spreadsheet.v20.1.Core.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.XtraPdfViewer.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.XtraPdfViewer.v20.1.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Pdf.v20.1.Drawing"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Pdf.v20.1.Drawing.dll</HintPath><Private>True</Private></Reference>
+    <Reference Include="DevExpress.Images.v20.1"><HintPath>C:\Program Files (x86)\DevExpress 20.1\Components\Bin\Framework\DevExpress.Images.v20.1.dll</HintPath><Private>True</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Invoice.cs" />
+    <Compile Include="InvoiceForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="InvoiceForm.Designer.cs"><DependentUpon>InvoiceForm.cs</DependentUpon></Compile>
+    <Compile Include="PriceLine.cs" />
+    <Compile Include="PriceListForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="PriceListForm.Designer.cs"><DependentUpon>PriceListForm.cs</DependentUpon></Compile>
+    <Compile Include="DocumentItem.cs" />
+    <Compile Include="DocumentsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="DocumentsForm.Designer.cs"><DependentUpon>DocumentsForm.cs</DependentUpon></Compile>
+    <Compile Include="Program.cs" />
+    <EmbeddedResource Include="DocumentsForm.resx"><DependentUpon>DocumentsForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="DocumentsForm.fr.resx"><DependentUpon>DocumentsForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="DocumentsForm.ar.resx"><DependentUpon>DocumentsForm.cs</DependentUpon></EmbeddedResource>
+    <Content Include="samples\Contract.pdf"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="samples\Delivery note.pdf"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <EmbeddedResource Include="PriceListForm.resx"><DependentUpon>PriceListForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="PriceListForm.fr.resx"><DependentUpon>PriceListForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="PriceListForm.ar.resx"><DependentUpon>PriceListForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="InvoiceForm.resx"><DependentUpon>InvoiceForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="InvoiceForm.fr.resx"><DependentUpon>InvoiceForm.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="InvoiceForm.ar.resx"><DependentUpon>InvoiceForm.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

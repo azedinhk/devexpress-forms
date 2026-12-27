@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Facture</value>
+  </data>
+  <data name="layoutNumber.Text" xml:space="preserve">
+    <value>Numéro</value>
+  </data>
+  <data name="layoutDate.Text" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="layoutCustomer.Text" xml:space="preserve">
+    <value>Client</value>
+  </data>
+  <data name="lookCustomer.Properties.NullValuePrompt" xml:space="preserve">
+    <value>Choisissez un client</value>
+  </data>
+  <data name="colProduct.Caption" xml:space="preserve">
+    <value>Article</value>
+  </data>
+  <data name="colQuantity.Caption" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="colPrice.Caption" xml:space="preserve">
+    <value>Prix</value>
+  </data>
+  <data name="colAmount.Caption" xml:space="preserve">
+    <value>Montant</value>
+  </data>
+  <data name="btnAddLine.Text" xml:space="preserve">
+    <value>Ajouter une ligne</value>
+  </data>
+  <data name="btnDeleteLine.Text" xml:space="preserve">
+    <value>Supprimer la ligne</value>
+  </data>
+  <data name="btnSave.Text" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="Message.Customer" xml:space="preserve">
+    <value>Choisissez un client.</value>
+  </data>
+  <data name="Message.Product" xml:space="preserve">
+    <value>Choisissez un article.</value>
+  </data>
+  <data name="Message.Quantity" xml:space="preserve">
+    <value>Saisissez une quantité supérieure à zéro.</value>
+  </data>
+  <data name="Message.NoLine" xml:space="preserve">
+    <value>Ajoutez au moins une ligne.</value>
+  </data>
+  <data name="Message.Delete" xml:space="preserve">
+    <value>Supprimer cette ligne ?</value>
+  </data>
+</root>

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="colTitle.Caption" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="colDate.Caption" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="layoutSearch.Text" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="btnPrevious.Text" xml:space="preserve">
+    <value>Page précédente</value>
+  </data>
+  <data name="btnNext.Text" xml:space="preserve">
+    <value>Page suivante</value>
+  </data>
+  <data name="btnSaveCopy.Text" xml:space="preserve">
+    <value>Enregistrer une copie</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="Message.Page" xml:space="preserve">
+    <value>Page {0} sur {1}</value>
+  </data>
+  <data name="Message.NotFound" xml:space="preserve">
+    <value>« {0} » est introuvable.</value>
+  </data>
+  <data name="Message.Missing" xml:space="preserve">
+    <value>Ce fichier n'existe plus.</value>
+  </data>
+  <data name="Message.Damaged" xml:space="preserve">
+    <value>Ce fichier ne peut pas être lu comme un PDF.</value>
+  </data>
+  <data name="Message.Locked" xml:space="preserve">
+    <value>Ce document est protégé par un mot de passe.</value>
+  </data>
+  <data name="Message.Password" xml:space="preserve">
+    <value>Mot de passe du document</value>
+  </data>
+</root>

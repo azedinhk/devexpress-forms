@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Text" xml:space="preserve">
+    <value>فاتورة</value>
+  </data>
+  <data name="layoutNumber.Text" xml:space="preserve">
+    <value>الرقم</value>
+  </data>
+  <data name="layoutDate.Text" xml:space="preserve">
+    <value>التاريخ</value>
+  </data>
+  <data name="layoutCustomer.Text" xml:space="preserve">
+    <value>الزبون</value>
+  </data>
+  <data name="lookCustomer.Properties.NullValuePrompt" xml:space="preserve">
+    <value>اختر الزبون</value>
+  </data>
+  <data name="colProduct.Caption" xml:space="preserve">
+    <value>المادة</value>
+  </data>
+  <data name="colQuantity.Caption" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="colPrice.Caption" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="colAmount.Caption" xml:space="preserve">
+    <value>المبلغ</value>
+  </data>
+  <data name="btnAddLine.Text" xml:space="preserve">
+    <value>إضافة سطر</value>
+  </data>
+  <data name="btnDeleteLine.Text" xml:space="preserve">
+    <value>حذف السطر</value>
+  </data>
+  <data name="btnSave.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>طباعة</value>
+  </data>
+  <data name="Message.Customer" xml:space="preserve">
+    <value>اختر الزبون.</value>
+  </data>
+  <data name="Message.Product" xml:space="preserve">
+    <value>اختر المادة.</value>
+  </data>
+  <data name="Message.Quantity" xml:space="preserve">
+    <value>أدخل كمية أكبر من الصفر.</value>
+  </data>
+  <data name="Message.NoLine" xml:space="preserve">
+    <value>أضف سطرا واحدا على الأقل.</value>
+  </data>
+  <data name="Message.Delete" xml:space="preserve">
+    <value>هل تريد حذف هذا السطر؟</value>
+  </data>
+  <data name="$this.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="$this.RightToLeftLayout" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+</root>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Liste des prix</value>
+  </data>
+  <data name="btnOpen.Text" xml:space="preserve">
+    <value>Ouvrir un fichier Excel</value>
+  </data>
+  <data name="btnSaveAs.Text" xml:space="preserve">
+    <value>Enregistrer en Excel</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="btnApply.Text" xml:space="preserve">
+    <value>Appliquer les prix</value>
+  </data>
+  <data name="Column.Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="Column.Name" xml:space="preserve">
+    <value>Article</value>
+  </data>
+  <data name="Column.Price" xml:space="preserve">
+    <value>Prix</value>
+  </data>
+  <data name="Column.Discount" xml:space="preserve">
+    <value>Remise %</value>
+  </data>
+  <data name="Column.Net" xml:space="preserve">
+    <value>Prix net</value>
+  </data>
+  <data name="Column.Average" xml:space="preserve">
+    <value>Moyenne</value>
+  </data>
+  <data name="Message.Price" xml:space="preserve">
+    <value>Saisissez un prix supérieur ou égal à zéro.</value>
+  </data>
+  <data name="Message.Discount" xml:space="preserve">
+    <value>Saisissez une remise entre 0 et 100.</value>
+  </data>
+  <data name="Message.Locked" xml:space="preserve">
+    <value>Seules les cellules jaunes peuvent être modifiées.</value>
+  </data>
+  <data name="Message.File" xml:space="preserve">
+    <value>Ce fichier n'est pas une liste de prix créée par cet écran.</value>
+  </data>
+  <data name="Message.Unsaved" xml:space="preserve">
+    <value>Appliquer les modifications avant de fermer ?</value>
+  </data>
+  <data name="Message.Loaded" xml:space="preserve">
+    <value>{0} prix lus, {1} codes inconnus ignorés.</value>
+  </data>
+</root>

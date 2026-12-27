@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="layoutFrom.Text" xml:space="preserve">
+    <value>Du</value>
+  </data>
+  <data name="layoutTo.Text" xml:space="preserve">
+    <value>Au</value>
+  </data>
+  <data name="layoutCategory.Text" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="lookCategory.Properties.NullText" xml:space="preserve">
+    <value>Toutes les catégories</value>
+  </data>
+  <data name="colCode.Caption" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="colDate.Caption" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="colName.Caption" xml:space="preserve">
+    <value>Désignation</value>
+  </data>
+  <data name="colQuantity.Caption" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="colAmount.Caption" xml:space="preserve">
+    <value>Montant</value>
+  </data>
+  <data name="btnRefresh.Text" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="btnExcel.Text" xml:space="preserve">
+    <value>Excel</value>
+  </data>
+  <data name="btnPrint.Text" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>__TITLE__</value>
+  </data>
+</root>
