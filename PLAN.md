@@ -8,7 +8,7 @@
 
 ## 2. Publish
 - [x] Create the repository and upload this folder.
-- [ ] Turn on *Settings > General > Sponsorships*, and check that the Sponsor button appears.
+- [x] Sponsor button turned on.
 - [ ] Add topics: `devexpress`, `winforms`, `csharp`, `claude`, `claude-skill`.
 - [ ] Make release `v1.0.0` with `dist/devexpress-forms.skill` attached.
 
